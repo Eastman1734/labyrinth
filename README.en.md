@@ -3,6 +3,30 @@
 A tilt-controlled ball-in-a-maze game for Wear OS, built for the Galaxy Watch Ultra.
 Tilt your wrist and guide a ball through a circular maze to the hole in the center.
 
+## Gallery
+
+These images are rendered from the game's own code (the maze generator and the physics
+engine), not screenshots of the watch.
+
+**All 30 levels.** Six tiers from 5 to 10 rings. Color shows difficulty, from cool blue to red.
+
+![All 30 levels](docs/images/1-levels-overview.png)
+
+**One route to the center.** Every maze is perfect: fully connected, with exactly one route from the outer ring to the hole.
+
+![Solution path](docs/images/2-solution-path.png)
+
+**Ball physics.** A path produced by the physics engine: a solid rolling sphere with rolling resistance, wall contact and friction, steered by tilt only.
+
+![Ball path](docs/images/3-ball-physics-trail.png)
+
+**Super game.** An endless mode with a procedural maze generator: always 10 rings, each level the longest of 8 generated candidates.
+
+![Super game](docs/images/4-super-game.png)
+
+**Difficulty.** Solution length grows through the campaign and stays high in the Super game.
+
+![Difficulty by solution length](docs/images/5-difficulty-curve.png)
 ## Gameplay
 
 The maze is a set of concentric rings. Your wrist is the controller: tilt the watch and
