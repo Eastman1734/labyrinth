@@ -6,6 +6,22 @@ English description: [README.en.md](README.en.md)
 * `app/` — Wear OS приложение: заставка с логотипом, меню, 30 уровней, лабиринт из слоёв-текстур с параллаксом, «монета» при смене уровня, вибро, 8-битная тема меню.
 * `tools/` — PowerShell-скрипты: проверка окружения, сборка, установка на часы.
 
+## Screenshots
+
+Real screenshots from a Galaxy Watch Ultra.
+
+<table>
+<tr>
+<td align="center"><img src="docs/images/screens/01-splash.png" width="260" alt="Splash screen"><br>Splash screen</td>
+<td align="center"><img src="docs/images/screens/02-easy-blue.png" width="260" alt="Easy level"><br>An easy level (cool blue)</td>
+<td align="center"><img src="docs/images/screens/03-mid-green.png" width="260" alt="Mid-tier level"><br>A mid-tier level (green)</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/images/screens/04-parallax.png" width="260" alt="Parallax walls"><br>Parallax: the walls lean with the tilt of the watch</td>
+<td align="center"><img src="docs/images/screens/05-hard-red.png" width="260" alt="Hard level"><br>A hard level (red)</td>
+<td align="center"><img src="docs/images/screens/06-neutral-tilt.png" width="260" alt="Setting the neutral tilt"><br>Long press sets the current tilt as neutral: hold still</td>
+</tr>
+</table>
 ## Gallery
 
 These images are rendered from the game's own code (the maze generator and the physics
