@@ -1,0 +1,15 @@
+Labyrinth (Лабиринт) — игра «лабиринт с шариком» для Wear OS
+© Alex Balin & Claude
+
+Лицензия / License:
+  1 доллар США за копию.  /  US$1 per copy.
+  Одна оплаченная копия — одно устройство-владелец; распространение исходного кода и приложения без оплаты копий не допускается
+  без согласия авторов. / One paid copy per owner; redistributing the app or source without paid copies requires the authors' consent.
+
+Сторонние компоненты / Third-party:
+  Kotlin standard library — Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+  Android platform APIs — Apache License 2.0.
+  Других библиотек нет; логотип создан авторами; музыка и мультик сгенерированы кодом проекта.
+
+Это неформальное изложение условий, не юридическая консультация. Для коммерческой публикации (Google Play, налоги, возвраты)
+текст стоит согласовать с юристом. / This is an informal statement of terms, not legal advice.
