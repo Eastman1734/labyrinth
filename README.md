@@ -1,3 +1,5 @@
+English description: [README.en.md](README.en.md)
+
 # labyrinth — игра «Лабиринт с шариком» для Galaxy Watch Ultra
 
 * `core/` — чистый Kotlin/JVM, без Android: генератор круглого лабиринта, физика шарика, обработка датчиков.
